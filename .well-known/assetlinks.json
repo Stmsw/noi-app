@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.noicompanion.noi_app",
       "sha256_cert_fingerprints": [
-        "0C:2F:56:F2:3C:F2:4B:62:BD:A5:2F:70:1D:63:7F:99:AD:4E:3C:28:74:AE:CD:15:3A:C1:55:4C:49:DA:92:AE"
+        "0C:2F:56:F2:3C:F2:4B:62:BD:A5:2F:70:1D:63:7F:99:AD:4E:3C:28:74:AE:CD:15:3A:C1:55:4C:49:DA:92:AE",
+        "D3:B5:F5:FC:DF:53:51:2C:E6:90:A6:D3:29:E6:BA:9C:75:17:72:5F:B6:68:04:28:BC:47:7F:72:62:A8:5D:F0"
       ]
     }
   }
