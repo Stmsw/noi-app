@@ -66,23 +66,23 @@
     <p class="eyebrow">Gestione account</p>
     <h1>Elimina il tuo account</h1>
 
-    <p>Puoi eliminare il tuo account direttamente dall'app (Impostazioni › Elimina account): vengono cancellati subito l'account di accesso, il profilo, gli stati, il Confessionale, i collegamenti con i partner, i check-in e i dati salvati sul telefono.</p>
-
-    <p>Per eliminare anche tutti gli altri dati associati, oppure se non hai più accesso all'app, compila il modulo qui sotto. Elaboriamo le richieste entro 30 giorni ed eliminiamo:</p>
+    <p><strong>Dall'app, subito.</strong> In nOi apri Impostazioni › Elimina account. Per sicurezza serve un accesso recente: se l'app te lo chiede, esci, rientra ed elimina entro qualche minuto. Vengono eliminati subito:</p>
     <ul>
-      <li>Profilo e dati di registrazione, compresi numero di telefono e PIN di accesso</li>
-      <li>Messaggi vocali, foto, video e documenti che hai inviato in chat, e la foto profilo</li>
-      <li>Il backup cifrato della tua chiave</li>
-      <li>Conversazioni con l'assistente AI, ricordi, registro di coppia, Spazio Privé e altri dati elaborati dall'AI</li>
-      <li>Agenda, dati del ciclo, profilo nOiNet, cronologia delle chiamate e partite</li>
-      <li>Impostazioni e preferenze</li>
+      <li>l'account di accesso, il profilo con agenda, ricordi, registro e impostazioni, e il numero nell'elenco di accesso con PIN</li>
+      <li>i messaggi che hai scritto nelle chat e nei gruppi, compresi vocali, foto, video e documenti inviati, e le foto profilo sul nostro server</li>
+      <li>le conversazioni con l'assistente AI, il Confessionale, gli stati, i check-in, i dati di coppia e lo Spazio Privé</li>
+      <li>il collegamento nella rubrica delle persone con cui eri collegato, le richieste di collegamento, la cronologia delle chiamate e le partite</li>
+      <li>il profilo nOiNet, il backup cifrato della tua chiave e i dati dell'abbonamento presso RevenueCat</li>
+      <li>tutti i dati salvati sul telefono</li>
     </ul>
 
-    <p>I messaggi che hai inviato ad altri utenti restano visibili ai destinatari.</p>
+    <p><strong>Cosa resta:</strong> i messaggi scritti dalle altre persone nelle chat con te (sono loro) e, nelle loro chat, l'anteprima dell'ultimo messaggio; alcuni riferimenti a te nei dati delle altre persone, per esempio il tuo nome come partner o un blocco che hanno impostato su di te, che toglieremo con un prossimo aggiornamento; lo storico degli acquisti presso Google Play, per obblighi fiscali; le segnalazioni fatte da altri utenti su questo account, per la sicurezza; i rapporti sugli arresti anomali conservati da Firebase Crashlytics per il periodo previsto dal servizio. Dettagli nell'<a href="privacy.html">informativa</a>.</p>
 
     <div class="notice">
-      <p><strong>Attenzione:</strong> questa operazione è irreversibile. Una volta eliminato, il tuo account non potrà essere recuperato. Se hai un abbonamento attivo, annullalo prima dalla app o dal Google Play Store per evitare addebiti futuri.</p>
+      <p><strong>Attenzione:</strong> l'operazione è irreversibile. <strong>Eliminare l'account non annulla un abbonamento attivo:</strong> annullalo da Google Play (Play Store › profilo › Pagamenti e abbonamenti › Abbonamenti), altrimenti continua a rinnovarsi.</p>
     </div>
+
+    <p><strong>Se non puoi usare l'app</strong> (per esempio hai perso il telefono), compila il modulo qui sotto: verifichiamo che l'account sia tuo e cancelliamo gli stessi dati entro 30 giorni.</p>
 
     <form name="delete-account" method="POST" netlify netlify-honeypot="bot-field" id="deleteForm">
       <input type="hidden" name="form-name" value="delete-account">
@@ -99,7 +99,7 @@
 
       <div class="checkbox-row">
         <input type="checkbox" id="confirm" name="confirm" required>
-        <span>Confermo di voler eliminare definitivamente il mio account e tutti i dati associati. Comprendo che questa azione è irreversibile.</span>
+        <span>Confermo di voler eliminare definitivamente il mio account e i dati elencati sopra. Comprendo che questa azione è irreversibile.</span>
       </div>
 
       <button type="submit" id="submitBtn">Richiedi eliminazione account</button>
