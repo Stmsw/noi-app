@@ -30,3 +30,20 @@ noi-app-*.json
 /ICONA C/
 /LOGHI GOOGLE/
 /loghiHD/
+
+# Altri file che non sono il sito (V13 27/12/2026 17:20)
+/NOI_STATUS_REPORT.md
+/Piano di Lancio.pdf
+/noi-api-tests.http
+/vendor_monitor.js
+/analysis_options.yaml
+/cline_custom_instructions.md
+/noi_logo_preview.html
+/app_icon_1024.png
+/app_icon_full.png
+/favicon_layer0.png
+/logo_dark_layer0.png
+/logo_dark_layer1.png
+/noi_logo_dark_HD.png
+/noi_logo_icon_HQ.png
+/silvia_black.png
