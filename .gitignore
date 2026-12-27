@@ -13,3 +13,20 @@ NOI APP-desktop/
 noi-app-*.json
 *.key
 *.jks
+
+# File e cartelle che non sono il sito — MAI in git (V13 27/12/2026 17:00, punto 0 di SPRINT_258)
+*.docx
+*.xcf
+/CONTEXT.md
+/server.js
+/files.zip
+/NOI_HANDOFF/
+/noi_app/
+/noi-app/
+/noi_admin/
+/builds/
+/.claude/
+/.vscode/
+/ICONA C/
+/LOGHI GOOGLE/
+/loghiHD/
